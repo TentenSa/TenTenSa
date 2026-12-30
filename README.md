@@ -1,4 +1,4 @@
-<a href="https://tentensa.github.io/sanjanachannakrishna.github.io/"><img src="assets/banner.svg" width="100%" alt="Sanjana Channakrishna, Lead Software Engineer and ISO/SAE 21434 Project Security Manager. I build the memory and security layers that decide whether an ECU starts, stays trusted and keeps its data."></a>
+<a href="https://tentensa.github.io/sanjanachannakrishna.github.io/"><img src="assets/banner.svg" width="100%" alt="Sanjana Channakrishna (with a headbanging axolotl), Lead Software Engineer and ISO/SAE 21434 Project Security Manager. I build the memory and security layers that decide whether an ECU starts, stays trusted and keeps its data."></a>
 
 <a href="https://tentensa.github.io/sanjanachannakrishna.github.io/"><img src="assets/portfolio.svg" width="100%" alt="Visit my portfolio: tentensa.github.io/sanjanachannakrishna.github.io"></a>
 
@@ -11,4 +11,5 @@
 
 <img src="assets/glance.svg" width="100%" alt="At a glance: 8 years of AUTOSAR Classic on Infineon AURIX TC3xx, 7 concurrent OEM programmes, 1M+ vehicles running software I shipped, 6 OEM type-approval gates as Project Security Manager.">
 
-[Portfolio](https://tentensa.github.io/sanjanachannakrishna.github.io/) · [LinkedIn](https://www.linkedin.com/in/sanjanachannakrishna)
+<a href="https://tentensa.github.io/sanjanachannakrishna.github.io/"><img src="assets/btn-portfolio.svg" width="49%" alt="Portfolio site"></a>
+<a href="https://www.linkedin.com/in/sanjanachannakrishna"><img src="assets/btn-linkedin.svg" width="49%" alt="LinkedIn profile"></a>
